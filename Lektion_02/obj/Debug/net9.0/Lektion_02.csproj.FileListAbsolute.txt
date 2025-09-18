@@ -1,0 +1,14 @@
+/Users/sardine/Documents/Csharp101/Lektion_02/bin/Debug/net9.0/Lektion_02
+/Users/sardine/Documents/Csharp101/Lektion_02/bin/Debug/net9.0/Lektion_02.deps.json
+/Users/sardine/Documents/Csharp101/Lektion_02/bin/Debug/net9.0/Lektion_02.runtimeconfig.json
+/Users/sardine/Documents/Csharp101/Lektion_02/bin/Debug/net9.0/Lektion_02.dll
+/Users/sardine/Documents/Csharp101/Lektion_02/bin/Debug/net9.0/Lektion_02.pdb
+/Users/sardine/Documents/Csharp101/Lektion_02/obj/Debug/net9.0/Lektion_02.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sardine/Documents/Csharp101/Lektion_02/obj/Debug/net9.0/Lektion_02.AssemblyInfoInputs.cache
+/Users/sardine/Documents/Csharp101/Lektion_02/obj/Debug/net9.0/Lektion_02.AssemblyInfo.cs
+/Users/sardine/Documents/Csharp101/Lektion_02/obj/Debug/net9.0/Lektion_02.csproj.CoreCompileInputs.cache
+/Users/sardine/Documents/Csharp101/Lektion_02/obj/Debug/net9.0/Lektion_02.dll
+/Users/sardine/Documents/Csharp101/Lektion_02/obj/Debug/net9.0/refint/Lektion_02.dll
+/Users/sardine/Documents/Csharp101/Lektion_02/obj/Debug/net9.0/Lektion_02.pdb
+/Users/sardine/Documents/Csharp101/Lektion_02/obj/Debug/net9.0/Lektion_02.genruntimeconfig.cache
+/Users/sardine/Documents/Csharp101/Lektion_02/obj/Debug/net9.0/ref/Lektion_02.dll
